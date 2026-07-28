@@ -1,7 +1,7 @@
 # Roadmap checklist — recipe app project
 
 ## Phase 0 — setup
-- [ ] Initialize repo, first commit
+- [x] Initialize repo, first commit
 - [ ] Scaffold project (Vite + React + Tailwind)
 - [ ] Build cover page with animation + centered CTA button
 
