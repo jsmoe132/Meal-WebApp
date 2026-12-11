@@ -2,7 +2,7 @@
 
 ## Phase 0 — setup
 - [x] Initialize repo, first commit
-- [ ] Scaffold project (Vite + React + Tailwind)
+- [x] Scaffold project (Vite + React + Tailwind)
 - [ ] Build cover page with animation + centered CTA button
 
 ## Phase 1 — MVP (stop here if time-boxed, this alone is demo-able)
