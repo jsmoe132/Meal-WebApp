@@ -1,1 +1,26 @@
 @import "tailwindcss";
+
+/*
+  The app's colors and fonts live here, in ONE place.
+  Change a hex code below and every screen updates.
+  Tailwind turns each --color-xxx into classes like bg-beige, text-brown, border-tan.
+*/
+@theme {
+  --color-beige: #f5ebdd;      /* page background */
+  --color-cream: #fbf6ee;      /* panels */
+  --color-tan: #d2b48c;        /* borders, kitchen fixtures */
+  --color-green: #6b8e4e;      /* main action color (Cook button) */
+  --color-green-dark: #557139; /* button hover */
+  --color-brown: #4a3b2c;      /* text */
+
+  --font-sans: system-ui, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  @apply bg-beige text-brown font-sans antialiased;
+}
+
+/* Keeps pixel art sharp later, when real sprites replace the placeholders */
+.pixelated {
+  image-rendering: pixelated;
+}
